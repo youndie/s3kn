@@ -19,14 +19,13 @@ kotlin {
     // `ktor-client-darwin` — `ktor-client-curl` publishes nothing for iOS at all
     // (docs/research/research-architecture.md, fact 1.11). `watchos` and `tvos` are left out although
     // every dependency publishes them: no test has ever run there, and "it compiles" is a different
-    // claim from "it works". `macosX64` is left out for a stronger reason: Kotlin has deprecated the
-    // target and nothing here has ever run on it.
+    // claim from "it works". `macosX64` and `iosX64` are left out for a stronger reason: Kotlin 2.5
+    // no longer compiles the x64 Apple targets.
     jvm()
     linuxX64()
     macosArm64()
     iosArm64()
     iosSimulatorArm64()
-    iosX64()
 
     sourceSets {
         commonMain.dependencies {
