@@ -23,7 +23,7 @@ pluginManagement {
 plugins {
     // The repositories with their content filters and the shared `wip` catalog, plus the check that
     // this repository's `.editorconfig` is the one the rest of them use.
-    id("io.github.youndie.sborka.settings") version "0.5.0.142"
+    id("io.github.youndie.sborka.settings") version "0.5.0.154"
 }
 
 enableFeaturePreview("TYPESAFE_PROJECT_ACCESSORS")
